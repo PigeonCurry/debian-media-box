@@ -1,12 +1,12 @@
 # Debian 小药盒
 
-| 包装盒                     | 说明书                          |
+| Debian 13.8 包装盒（amd64） | Debian 13.8 说明书（简体中文） |
 |:-------------------------:|:------------------------------:|
-| ![](./.readme/box_all.jpg) | ![](./.readme/instruction.jpg) |
+| ![Debian 13.8 amd64 包装盒展开图](./.readme/box_all.jpg) | ![Debian 13.8 简体中文说明书](./.readme/instruction.jpg) |
 
 ## 使用
 
-从[本仓库的最新社区打印版](https://github.com/PigeonCurry/debian-media-box/releases/latest)下载包装盒和说明书，也可以查看[原作者的发布版本](https://github.com/moesoha/debian-media-box/releases/latest)。
+从[本仓库的最新发布页](https://github.com/PigeonCurry/debian-media-box/releases/latest)下载包装盒和说明书，也可以查看[原作者的发布版本](https://github.com/moesoha/debian-media-box/releases/latest)。
 
 对于包装盒，建议使用足够大的 300g 铜版纸的光面打印出包装盒 TIF 文件（推荐）或者 PDF 文档的第一页，之后沿线裁下并粘胶折叠即可。（注意：喷墨打印机打光面铜版纸很容易掉色。）为了方便制作纸盒，有加入部分辅助线，如果感觉影响美观可以自行删去。
 
